@@ -1,4 +1,7 @@
 # Multi coil quitar pickup
+[Buy me a coffee](https://www.paypal.com/ncp/payment/UY6RJK9AQ6HVC)
+
+
 ## EXI-CCW, Revolutionarry quitar pickup
 
 * Found a funny video:
