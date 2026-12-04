@@ -68,23 +68,21 @@ length_ext=93.0;    // length of the pickup
 width_ext=37.8;     // width
 height_exterior=22; // height    
 holes_offset=3.0;   // center of screw holes offset from left right margin
-walls_width_mm=1.5;  // walls width
+walls_width_mm=1.2;  // walls width
 length_interior=length_ext-walls_width_mm; // the interior length
 width_interior=width_ext-walls_width_mm;   // the interior width
-
 screw_bord_small_h=16.5;
 
 
 screw_xoffset_x=(length_ext/2)-holes_offset;
 deccub=screw_xoffset_x+6;
 clip_cube_hole_x=(length_ext/2)+7.51;//51.85;
-sml_ext_r=2.8;
+sml_ext_r=3.0; // top screw hole wall wodth
 
-
-int_hl=1.7;
-cuhole=5.0;
+int_hl=1.7; // screw hole
+cuhole=5.0; //
 sbh=10.0;
-base_radius=3.5;
+base_radius=4.2; //base wall thick / top screw cut;
 
 difference(){
 
@@ -92,7 +90,7 @@ difference(){
     {
         difference() {
             
-            roundedcube([length_ext,width_ext,height_exterior], true, 1.0,"xy");
+            roundedcube([length_ext,width_ext,height_exterior], true, 0.6,"all");
             translate([0,0,-6]){
                 cube([length_interior,width_interior,30.9], center=true );
             }
@@ -174,11 +172,12 @@ difference(){
 
         }
     }
-    /*
+    
     CW=1.2;
     YTR=10.3;
     CH=1.5;
-    TRP=35;
+    TRP=38;
+    /*
     union(){
         translate([TRP,-15,YTR]){
             rotate([45,0,0]){   
